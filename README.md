@@ -167,12 +167,12 @@ Results-oriented Full-Stack Software Developer with 8+ years of experience archi
 ### 🔭 Recent Open Source Activity
 
 <!-- START_SECTION:activity -->
-- 🟢 **Merged PR**: [Pull Request](https://github.com/FirebaseExtended/rxfire) in [`FirebaseExtended/rxfire`](https://github.com/FirebaseExtended/rxfire) <sub>`2026-10-29`</sub>
-- ⚠️ **Opened Issue**: [Drop support for Firebase v9 and v10](https://github.com/FirebaseExtended/rxfire/issues/158) in [`FirebaseExtended/rxfire`](https://github.com/FirebaseExtended/rxfire) <sub>`2026-10-28`</sub>
-- 🟢 **Merged PR**: [Pull Request](https://github.com/angular/angularfire) in [`angular/angularfire`](https://github.com/angular/angularfire) <sub>`2026-10-27`</sub>
-- 🟢 **Merged PR**: [Pull Request](https://github.com/KingDarBoja/Anno-Encyclopaedia) in [`KingDarBoja/Anno-Encyclopaedia`](https://github.com/KingDarBoja/Anno-Encyclopaedia) <sub>`2026-10-26`</sub>
-- 🟢 **Closed PR**: [Pull Request](https://github.com/KingDarBoja/nx-firebase) in [`KingDarBoja/nx-firebase`](https://github.com/KingDarBoja/nx-firebase) <sub>`2025-07-14`</sub>
-- 🟢 **Merged PR**: [Pull Request](https://github.com/KingDarBoja/angularfire-docs) in [`KingDarBoja/angularfire-docs`](https://github.com/KingDarBoja/angularfire-docs) <sub>`2026-10-24`</sub>
+- 🚀 **Published Release**: [Patch 3.0.1](https://github.com/KingDarBoja/Anno-Encyclopaedia/releases/tag/v3.0.1) in [`KingDarBoja/Anno-Encyclopaedia`](https://github.com/KingDarBoja/Anno-Encyclopaedia) <sub>`2026-11-28`</sub>
+- 🟢 **Merged PR**: [Pull Request](https://github.com/KingDarBoja/Anno-Encyclopaedia) in [`KingDarBoja/Anno-Encyclopaedia`](https://github.com/KingDarBoja/Anno-Encyclopaedia) <sub>`2026-11-28`</sub>
+- 🚀 **Published Release**: [Anno 117 - 3.0.0 Data - Dawn of the Nile DLC ](https://github.com/KingDarBoja/Anno-Encyclopaedia/releases/tag/v3.0.0) in [`KingDarBoja/Anno-Encyclopaedia`](https://github.com/KingDarBoja/Anno-Encyclopaedia) <sub>`2026-11-28`</sub>
+- 🟢 **Merged PR**: [Pull Request](https://github.com/anno-mods/asset-extractor) in [`anno-mods/asset-extractor`](https://github.com/anno-mods/asset-extractor) <sub>`2026-11-28`</sub>
+- 🟢 **Opened PR**: [Pull Request](https://github.com/FirebaseExtended/rxfire) in [`FirebaseExtended/rxfire`](https://github.com/FirebaseExtended/rxfire) <sub>`2026-11-08`</sub>
+- ⚠️ **Opened Issue**: [Suggestion: Include compatibility matrix at README](https://github.com/FirebaseExtended/rxfire/issues/160) in [`FirebaseExtended/rxfire`](https://github.com/FirebaseExtended/rxfire) <sub>`2026-11-08`</sub>
 <!-- END_SECTION:activity -->
 
 ---
